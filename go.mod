@@ -3,7 +3,7 @@ module github.com/syngit-org/syngit
 go 1.27.3
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/fluxcd/helm-controller/api v1.7.2
 	github.com/go-git/go-billy/v5 v5.9.2
 	github.com/go-git/go-git/v5 v5.19.3
