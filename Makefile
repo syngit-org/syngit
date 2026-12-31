@@ -400,7 +400,7 @@ ENVTEST_VERSION ?= v0.25.2
 # renovate: datasource=github-releases depName=kubernetes-sigs/controller-tools extractVersion=^envtest-v(?<version>.+)$
 ENVTEST_K8S_VERSION = 1.37.0
 # renovate: datasource=go depName=github.com/golangci/golangci-lint/v2
-GOLANGCI_LINT_VERSION ?= v2.15.0
+GOLANGCI_LINT_VERSION ?= v2.16.0
 # renovate: datasource=go depName=github.com/onsi/ginkgo/v2
 GINKGO_VERSION ?= v2.38.0
 GOCOVMERGE_VERSION ?= v0.0.0-20160331181800-b5bfa59ec0ad
